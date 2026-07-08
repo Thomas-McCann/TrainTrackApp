@@ -1,0 +1,16 @@
+{
+  "name": "traintrack-app",
+  "version": "1.0.0",
+  "description": "Traintrack fitness app with login system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "bcryptjs": "^2.4.3"
+  }
+}
